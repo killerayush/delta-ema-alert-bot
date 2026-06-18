@@ -1,8 +1,3 @@
 {
-  "crons": [
-    {
-      "path": "/api/check",
-      "schedule": "* * * * *"
-    }
-  ]
+  "comment": "Cron runs via GitHub Actions (free). Vercel is only used to expose /api/check as a manual test endpoint."
 }

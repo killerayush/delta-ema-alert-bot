@@ -1,0 +1,6 @@
+{
+  "name": "delta-ema-alert",
+  "version": "1.0.0",
+  "description": "BTC EMA100 ribbon touch alerts from Delta Exchange → Telegram (Vercel cron)",
+  "type": "module"
+}
